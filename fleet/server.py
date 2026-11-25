@@ -1,4 +1,3 @@
-"""Local/LAN fleet server. Interfaces never access SQLite directly."""
 import base64
 from datetime import datetime, timezone
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
